@@ -1,0 +1,1 @@
+ML Project: CLUSTERING\nGenerated on 2027-01-02\n\nDescription\nThis is an automated ML project for clustering.\n\nFiles\n- project.py: Main project implementation\n- requirements.txt: Project dependencies
